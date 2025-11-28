@@ -1785,6 +1785,40 @@ FROM (
  <div class="trailing"></div>
 </div>
 </section>
+<section class="variable-size-headings light title-and-columns-container responsive" style="">
+<div class="header">
+ <div class="leading"></div>
+ <div class="middle"></div>
+ <div class="trailing"></div>
+</div> 
+<div class="layout-title-and-columns slide-contents columns-items-2 "> 
+ <div class="title-part element-group">
+  <h1 id="recap:substringmatching">Recap: Substring matching</h1>
+ </div> 
+ <div class="column-part element-group">
+  <h2 id="considerations">Considerations</h2> 
+  <ul> 
+   <li>Normalization</li> 
+   <li>Accents (ASCII-folding)</li> 
+   <li>Case sensitivity</li> 
+  </ul>
+ </div>
+ <div class="column-part element-group">
+  <h2 id="approaches">Approaches</h2> 
+  <ul> 
+   <li>In-memory (or linear scan)</li> 
+   <li>Prefix <code>LIKE</code> with regular indexes</li> 
+   <li>N-grams with inverted index</li> 
+  </ul>
+ </div> 
+</div> 
+<div class="footnotes"></div> 
+<div class="footer">
+ <div class="leading"></div>
+ <div class="middle"></div>
+ <div class="trailing"></div>
+</div>
+</section>
 <section class="variable-size-headings light v-split-container responsive" style="">
 <div class="header">
  <div class="leading"></div>
@@ -1796,7 +1830,7 @@ FROM (
   <h1 id="full-textsearch">Full-text search</h1>
  </div> 
  <div class="element-group">
-  <p>Find documents relevant to the user's query by matching its contents against a corpus of documents.</p>
+  <p>Find documents relevant to the user's query by matching its contents against the corpus.</p>
  </div> 
 </div> 
 <div class="footnotes"></div> 
@@ -2478,6 +2512,30 @@ FROM (
     <img src="media/tools.svg" class=" size-contain position-center-center" />
    </figure>
   </div>
+ </div> 
+</div> 
+<div class="footnotes"></div> 
+<div class="footer">
+ <div class="leading"></div>
+ <div class="middle"></div>
+ <div class="trailing"></div>
+</div>
+</section>
+<section class="variable-size-headings light default-container responsive" style="">
+<div class="header">
+ <div class="leading"></div>
+ <div class="middle"></div>
+ <div class="trailing"></div>
+</div> 
+<div class="layout-default slide-contents"> 
+ <div class="element-group">
+  <h1 id="recap:full-textsearch">Recap: Full-text search</h1> 
+  <ul> 
+   <li>Text analysis turns a document into terms</li> 
+   <li>We index those terms in an inverted index</li> 
+   <li>At query time we do the same analysis on the query, and find documents which share the same terms</li> 
+   <li>We can then rank matches based on various stats</li> 
+  </ul>
  </div> 
 </div> 
 <div class="footnotes"></div> 
